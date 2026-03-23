@@ -13,7 +13,6 @@
 
 Đặc biệt, hệ thống được tối ưu hóa để **nhận diện khuôn mặt ngay cả khi đeo khẩu trang**, đảm bảo tính thích nghi cao trong các môi trường y tế hoặc phòng dịch.
 
----
 
 ## 🚀 Tính năng cốt lõi
 
@@ -27,7 +26,6 @@
 * **Giảng viên**: Theo dõi lịch giảng dạy, thực hiện điểm danh AI, điều chỉnh trạng thái thủ công và tự động tổng hợp điểm chuyên cần.
 * **Sinh viên**: Tra cứu thời khóa biểu cá nhân, lịch sử điểm danh và theo dõi tiến độ rèn luyện (Checkpoint).
 
----
 
 ## 🏗 Kiến trúc Kỹ thuật (Technical Stack)
 Dự án được xây dựng dựa trên mô hình **MVT (Model-View-Template)** bền vững và bảo mật:
@@ -37,7 +35,6 @@ Dự án được xây dựng dựa trên mô hình **MVT (Model-View-Template)*
 * **Database**: Microsoft SQL Server (Quản lý dữ liệu quan hệ chặt chẽ).
 * **Security**: Mã hóa mật khẩu chuẩn `pbkdf2_sha256` và bảo vệ truy cập qua Middleware/Decorators.
 
----
 
 ## 🔧 Hướng dẫn cài đặt
 
