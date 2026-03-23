@@ -1,0 +1,24 @@
+[
+  {
+    "id_student": "1",
+    "student_name": "Nguyen Van Son",
+    "email": "sonnvts02145@gmail.com",
+    "phone": "0987654321",
+    "address": "TP HCM",
+    "birthday": "2008-08-08",
+    "PathImageFolder": "./main/Dataset/FaceData/processed/1",
+    "password": "pbkdf2_sha256$1000000$dk8G04m4GohXzTeGjaNKQp$pgZUPkf5jfw6JbhtQu+m/sP4G+tC2s/WLlEEiaP1HPY=" 
+    // Pass: #11111Khanh
+  },
+  {
+    "id_student": "2",
+    "student_name": "Nguyen Ngoc Tu",
+    "email": "tunnts02153@gmail.com",
+    "phone": "0987654321",
+    "address": "TP HCM",
+    "birthday": "2008-08-08",
+    "PathImageFolder": "./main/Dataset/FaceData/processed/2",
+    "password": "pbkdf2_sha256$1000000$dk8G04m4GohXzTeGjaNKQp$pgZUPkf5jfw6JbhtQu+m/sP4G+tC2s/WLlEEiaP1HPY="
+    // Pass: #11111Khanh
+  }
+]

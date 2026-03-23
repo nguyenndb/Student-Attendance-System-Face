@@ -1,0 +1,13 @@
+[
+	{
+		"id" : 1,
+		"id_classroom_id" : 1,
+		"id_student_id" : "1"
+	},
+	{
+		"id" : 2,
+		"id_classroom_id" : 1,
+		"id_student_id" : "2"
+	}
+
+]

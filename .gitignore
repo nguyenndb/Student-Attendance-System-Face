@@ -1,0 +1,9 @@
+venv/
+*.pyc
+__pycache__/
+db.sqlite3
+.env
+*.pkl
+*.pb
+/main/Dataset/FaceData/
+main/Models/20180402-114759.pb

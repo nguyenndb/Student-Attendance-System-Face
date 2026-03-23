@@ -1,0 +1,12 @@
+[
+  {
+    "id_classroom": 1,
+    "name": "SD1903",
+    "begin_date": "2025-06-16",
+    "end_date": "2025-06-22",
+    "day_of_week_begin": 1,
+    "begin_time": "07:30:00.000000",
+    "end_time": "11:30:00.000000",
+    "id_lecturer_id": "1"
+  }
+]

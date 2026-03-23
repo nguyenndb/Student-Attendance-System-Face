@@ -1,0 +1,32 @@
+[
+  {
+    "id_staff": "admin",
+    "staff_name": "Nguyen Dinh Bao Nguyen",
+    "email": "admin@gmail.com",
+    "phone": "0987654321",
+    "address": "TP HCM",
+    "birthday": "2001-11-11",
+    "password": "pbkdf2_sha256$1000000$dk8G04m4GohXzTeGjaNKQp$pgZUPkf5jfw6JbhtQu+m/sP4G+tC2s/WLlEEiaP1HPY="
+    // pass: #11111Khanh
+  },
+  {
+    "id_staff": "1",
+    "staff_name": "Nguyen Duy Khanh",
+    "email": "user1@gmail.com",
+    "phone": "0987654321",
+    "address": "TP HCM",
+    "birthday": "2001-11-11",
+    "password": "pbkdf2_sha256$1000000$dk8G04m4GohXzTeGjaNKQp$pgZUPkf5jfw6JbhtQu+m/sP4G+tC2s/WLlEEiaP1HPY="
+    // pass: #11111Khanh
+  },
+  {
+    "id_staff": "2",
+    "staff_name": "Tran Viet Thang",
+    "email": "user2@gmail.com",
+    "phone": "0987654321",
+    "address": "TP HCM",
+    "birthday": "2001-11-11",
+    "password": "pbkdf2_sha256$1000000$dk8G04m4GohXzTeGjaNKQp$pgZUPkf5jfw6JbhtQu+m/sP4G+tC2s/WLlEEiaP1HPY="
+    // pass: #11111Khanh
+  }
+]
