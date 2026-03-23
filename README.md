@@ -50,8 +50,8 @@ Dự án được xây dựng dựa trên mô hình **MVT (Model-View-Template)*
    pip install -r requirements_v3.10.txt
 
 3. **Cấu hình Database**:
-   Cập nhật thông tin kết nối SQL Server trong FaceByAttendance/settings.py.
-   Thực hiện đồng bộ: python manage.py migrate
+   * Cập nhật thông tin kết nối SQL Server trong FaceByAttendance/settings.py.
+   * Thực hiện đồng bộ: python manage.py migrate
 
 4. **Chạy Server**:
    ```bash
